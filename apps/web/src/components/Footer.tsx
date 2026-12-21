@@ -9,6 +9,8 @@ const FOOTER_GROUPS = [
       { href: '/products/studio', label: 'XForge Studio' },
       { href: '/products/ai', label: 'XForge AI' },
       { href: '/products/cloud', label: 'XForge Cloud' },
+      { href: '/cloud', label: 'Cloud Dashboard' },
+      { href: '/admin', label: 'Admin Console' },
       { href: '/downloads', label: 'Downloads' },
       { href: '/pricing', label: 'Pricing' }
     ]

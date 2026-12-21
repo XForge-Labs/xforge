@@ -122,3 +122,123 @@ model FeatureFlag {
   description String
   updatedAt   DateTime @updatedAt
 }
+
+enum ReportStatus {
+  OPEN
+  UNDER_REVIEW
+  RESOLVED
+  DISMISSED
+}
+
+enum ScanStatus {
+  PENDING
+  PASSED
+  REJECTED
+  DISABLED
+}
+
+enum ComplaintStatus {
+  SUBMITTED
+  REVIEWING
+  ACTION_TAKEN
+  APPEALED
+  CLOSED
+}
+
+model CommunityCategory {
+  id             String          @id @default(cuid())
+  slug           String          @unique
+  name           String
+  description    String?
+  isGameSpecific Boolean         @default(false)
+  createdAt      DateTime        @default(now())
+  posts          CommunityPost[]
+}
+
+model CommunityPost {
+  id         String            @id @default(cuid())
+  categoryId String
+  category   CommunityCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  authorId   String
+  title      String
+  body       String
+  isLocked   Boolean           @default(false)
+  createdAt  DateTime          @default(now())
+  updatedAt  DateTime          @updatedAt
+  comments   CommunityComment[]
+}
+
+model CommunityComment {
+  id        String        @id @default(cuid())
+  postId    String
+  post      CommunityPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  authorId  String
+  body      String
+  createdAt DateTime      @default(now())
+}
+
+model ContentReport {
+  id         String       @id @default(cuid())
+  reporterId String
+  targetType String
+  targetId   String
+  reason     String
+  status     ReportStatus @default(OPEN)
+  createdAt  DateTime     @default(now())
+}
+
+model ReleaseArtifact {
+  id          String   @id @default(cuid())
+  productSlug String
+  version     String
+  channel     String
+  os          String
+  filename    String
+  sha256      String
+  permissions String[]
+  limitations String[]
+  createdAt   DateTime @default(now())
+}
+
+model MarketplaceItem {
+  id            String     @id @default(cuid())
+  slug          String     @unique
+  name          String
+  itemType      String
+  creatorId     String
+  compatibility String
+  scanStatus    ScanStatus @default(PENDING)
+  isDisabled    Boolean    @default(false)
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+}
+
+model Subscription {
+  id               String    @id @default(cuid())
+  userId           String    @unique
+  plan             String    @default("BASIC")
+  status           String    @default("ACTIVE")
+  currentPeriodEnd DateTime?
+  updatedAt        DateTime  @updatedAt
+}
+
+model SupportTicket {
+  id        String   @id @default(cuid())
+  userId    String
+  subject   String
+  category  String
+  status    String   @default("OPEN")
+  createdAt DateTime @default(now())
+}
+
+model IpComplaint {
+  id          String          @id @default(cuid())
+  claimant    String
+  contact     String
+  targetRef   String
+  claimType   String
+  details     String
+  status      ComplaintStatus @default(SUBMITTED)
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+}
