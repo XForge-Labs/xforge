@@ -1,37 +1,77 @@
 <p align="center">
-  <img src="assets/xforge-banner.svg" alt="XForge — Build beyond boundaries." width="100%" />
+  <img src="assets/xforge-hero-animated.svg" alt="XForge — Build beyond boundaries." width="100%" />
 </p>
 
-# XForge
+<p align="center">
+  <strong>Tools. Technology. Community.</strong><br/>
+  An independent, monochrome software ecosystem, developer platform, and unified community.
+</p>
 
-**Build beyond boundaries.**  
-*Tools. Technology. Community.*
-
-XForge is an independent, monochrome technology platform, software suite, developer ecosystem, and community built for gamers, creators, and developers.
-
-> **Showcase Assets:** Ready-to-use logos, icons, banners, and product badges are in [`assets/`](assets/README.md).
+<p align="center">
+  <a href="assets/README.md">Brand Showcase</a> ·
+  <a href="brand/BRAND_GUIDELINES.md">Brand Guidelines</a> ·
+  <a href="https://github.com/XForge-Labs/xforge-community/discussions">Community Hub</a> ·
+  <a href="DEPENDENCIES.md">Dependencies &amp; Setup</a>
+</p>
 
 ---
 
-## Independence Notice
+## Ecosystem Architecture
 
-XForge is an independent software and community platform. It is not affiliated with, endorsed by, sponsored by, or officially associated with any third-party game publisher or developer unless expressly stated.
+XForge is built as a modular, multi-game, general-purpose technology ecosystem with one unified identity (`XForge ID`) and a strict light-first monochrome design system (`#000000` · `#1D1D1F` · `#424245` · `#86868B` · `#F5F5F7` · `#FFFFFF`).
 
-## Status
+| Product | Role | Icon |
+| :--- | :--- | :---: |
+| **XForge Basic** | Free software utilities & local diagnostics | <img src="assets/products/xforge-basic.svg" width="28" /> |
+| **XForge Pro** | Advanced customization & signed plugins | <img src="assets/products/xforge-pro.svg" width="28" /> |
+| **XForge AI** | Analytical insights & workflow assistance | <img src="assets/products/xforge-ai.svg" width="28" /> |
+| **XForge Studio** | Visual configuration editor & dry-run simulator | <img src="assets/products/xforge-studio.svg" width="28" /> |
+| **XForge Hub** | Unified community forums, feed & moderation | <img src="assets/products/xforge-hub.svg" width="28" /> |
+| **XForge Cloud** | Central 18-section user dashboard & sync | <img src="assets/products/xforge-cloud.svg" width="28" /> |
+| **XForge Market** | Scanned templates, themes & extensions | <img src="assets/products/xforge-market.svg" width="28" /> |
+| **XForge SDK** | Developer APIs, scoped tokens & webhooks | <img src="assets/products/xforge-sdk.svg" width="28" /> |
+| **XForge ID** | Unified auth (Passkeys, 2FA, OAuth, sessions) | <img src="assets/products/xforge-id.svg" width="28" /> |
+| **XForge Labs** | Opt-in experimental research & beta flags | <img src="assets/products/xforge-labs.svg" width="28" /> |
+| **XForge Support** | Help center, tickets & publisher intake | <img src="assets/products/xforge-support.svg" width="28" /> |
+| **XForge Status** | Service availability & incident tracking | <img src="assets/products/xforge-status.svg" width="28" /> |
 
-- **Phase 1 (Approved):** Apple-inspired *Monolith Aperture* (`XF`) brand identity selected.
-- **Phase 2 (Complete):** Full editable SVG library (`32` SVGs), multi-format exports (`36` PNGs, `31` WebPs, `favicon.ico`, `XForge-Brand-Guidelines.pdf`), design tokens (`brand/tokens/`), and [BRAND_GUIDELINES.md](brand/BRAND_GUIDELINES.md).
-- **Showcase Ready:** Top-level [`assets/`](assets/README.md) directory for GitHub, Discord, Open Graph, and social media.
-- **Next — Phase 3:** Official XForge website (`Next.js`, `TypeScript`, `Tailwind CSS`, `shadcn/ui`).
+---
 
-## Repository Structure
+## Monorepo Structure
 
 ```text
-assets/         # GitHub showcase logos, icons, banners, and product badges
-brand/
-  BRAND_GUIDELINES.md
-  tokens/       # Monochrome color & typography design tokens
-  svg/          # Editable vector master files
-  exports/      # PNG, WebP, ICO, and PDF exports
-scripts/        # Reproducible SVG & multi-format export scripts
+XForge/
+├── apps/
+│   ├── web/           # Official Next.js 15 App Router website, /cloud & /admin (64 static routes)
+│   ├── api/           # NestJS + Prisma backend (XForge ID, Consent, Hub, Market, Admin RBAC)
+│   └── discord-bot/   # discord.js v14 community bot (11 categories, 9 roles, slash commands)
+├── assets/            # GitHub showcase logos, banners, animated hero & product icons
+├── brand/             # Editable SVG masters, PNG/WebP/ICO/PDF exports & design tokens
+├── docs/              # CI workflow template (ci.workflow.yml)
+├── scripts/           # Reproducible SVG & multi-format asset build scripts
+├── docker-compose.yml # PostgreSQL 16, Redis 7 & MinIO S3-compatible storage
+├── .env.example       # Environment variable template (no committed secrets)
+└── DEPENDENCIES.md    # External credentials, runtime services & legal review gates
 ```
+
+---
+
+## Local Development
+
+```bash
+# 1. Website (Next.js)
+cd apps/web && npm install && npm run dev
+
+# 2. Backend Services & API (NestJS + Prisma)
+docker compose up -d
+cd apps/api && npm install && npx prisma migrate dev && npm run dev
+
+# 3. Discord Bot (requires DISCORD_BOT_TOKEN in .env)
+cd apps/discord-bot && npm install && npm run build
+```
+
+---
+
+## Independence & Legal Notice
+
+XForge is an independent software and community platform. It is not affiliated with, endorsed by, sponsored by, or officially associated with any third-party game publisher or developer unless expressly stated. All 25 legal documents under `apps/web/src/data/legal.ts` are **drafts requiring qualified legal review** before commercial publication.

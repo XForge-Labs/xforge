@@ -8,10 +8,11 @@ export default function HomePage() {
       {/* Hero */}
       <section className="py-20 sm:py-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="max-w-3xl">
-            <p className="text-xs font-medium uppercase tracking-widest text-[var(--fg-muted)]">
-              Tools. Technology. Community.
-            </p>
+          <div className="max-w-3xl xf-fade-up">
+            <div className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-widest text-[var(--fg-muted)]">
+              <img src="/brand/xforge-icon.svg" alt="" className="h-4 w-4 rounded-sm" />
+              <span>Tools. Technology. Community.</span>
+            </div>
             <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[var(--fg-strong)] sm:text-6xl sm:leading-[1.05]">
               Build beyond boundaries.
             </h1>
@@ -37,7 +38,7 @@ export default function HomePage() {
           </div>
 
           {/* Minimalist monochrome architecture preview */}
-          <div className="mt-16 rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-10">
+          <div className="mt-16 rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-10 xf-fade-up-delay">
             <div className="grid gap-6 md:grid-cols-3">
               <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-6">
                 <p className="text-xs font-mono text-[var(--fg-muted)]">01 · ARCHITECTURE</p>
@@ -88,7 +89,7 @@ export default function HomePage() {
               <Link
                 key={product.slug}
                 href={`/products/${product.slug}`}
-                className="group rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-6 transition-colors hover:bg-[var(--surface)]"
+                className="xf-card group rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-6 hover:bg-[var(--surface)]"
               >
                 <div className="flex items-center justify-between">
                   <img src={product.icon} alt={product.name} className="h-11 w-11" />
