@@ -24,7 +24,6 @@ XForge offers **two focused product tiers** (**Basic** and **Pro**) unified unde
 | :--- | :--- | :---: |
 | **XForge Basic** *(Free)* | Essential utilities, local diagnostics, and full XForge Hub community access | <img src="assets/products/xforge-basic.svg" width="28" /> |
 | **XForge Pro** *(Premium)* | Advanced customization, encrypted cloud sync, signed extensions, and priority releases | <img src="assets/products/xforge-pro.svg" width="28" /> |
-| **XForge Hub & Cloud** | Unified community forums, central dashboard, downloads, and legal trust center | <img src="assets/products/xforge-hub.svg" width="28" /> |
 
 ---
 

@@ -7,7 +7,7 @@ Full editable vector sources and multi-format exports (`SVG`, `PNG`, `WebP`, `IC
 
 ## Brand Banner
 
-![XForge Banner](xforge-banner.svg)
+![XForge Banner](xforge-hero-animated.svg)
 
 ---
 
@@ -23,12 +23,8 @@ Full editable vector sources and multi-format exports (`SVG`, `PNG`, `WebP`, `IC
 
 ---
 
-## Ecosystem Product Icons
+## Product Tier Icons
 
-| Basic | Pro | AI | Studio | Hub | Cloud |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| <img src="products/xforge-basic.svg" width="44" /> | <img src="products/xforge-pro.svg" width="44" /> | <img src="products/xforge-ai.svg" width="44" /> | <img src="products/xforge-studio.svg" width="44" /> | <img src="products/xforge-hub.svg" width="44" /> | <img src="products/xforge-cloud.svg" width="44" /> |
-
-| Market | SDK | ID | Labs | Support | Status |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| <img src="products/xforge-market.svg" width="44" /> | <img src="products/xforge-sdk.svg" width="44" /> | <img src="products/xforge-id.svg" width="44" /> | <img src="products/xforge-labs.svg" width="44" /> | <img src="products/xforge-support.svg" width="44" /> | <img src="products/xforge-status.svg" width="44" /> |
+| XForge Basic | XForge Pro |
+| :---: | :---: |
+| <img src="products/xforge-basic.svg" width="48" /> | <img src="products/xforge-pro.svg" width="48" /> |
