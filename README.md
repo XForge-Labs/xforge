@@ -16,24 +16,15 @@
 
 ---
 
-## Ecosystem Architecture
+## Product Tiers & Platform
 
-XForge is built as a modular, multi-game, general-purpose technology ecosystem with one unified identity (`XForge ID`) and a strict light-first monochrome design system (`#000000` · `#1D1D1F` · `#424245` · `#86868B` · `#F5F5F7` · `#FFFFFF`).
+XForge offers **two focused product tiers** (**Basic** and **Pro**) unified under one account (`XForge ID`) and a strict light-first monochrome design system (`#000000` · `#1D1D1F` · `#424245` · `#86868B` · `#F5F5F7` · `#FFFFFF`).
 
-| Product | Role | Icon |
+| Tier / Pillar | Role | Icon |
 | :--- | :--- | :---: |
-| **XForge Basic** | Free software utilities & local diagnostics | <img src="assets/products/xforge-basic.svg" width="28" /> |
-| **XForge Pro** | Advanced customization & signed plugins | <img src="assets/products/xforge-pro.svg" width="28" /> |
-| **XForge AI** | Analytical insights & workflow assistance | <img src="assets/products/xforge-ai.svg" width="28" /> |
-| **XForge Studio** | Visual configuration editor & dry-run simulator | <img src="assets/products/xforge-studio.svg" width="28" /> |
-| **XForge Hub** | Unified community forums, feed & moderation | <img src="assets/products/xforge-hub.svg" width="28" /> |
-| **XForge Cloud** | Central 18-section user dashboard & sync | <img src="assets/products/xforge-cloud.svg" width="28" /> |
-| **XForge Market** | Scanned templates, themes & extensions | <img src="assets/products/xforge-market.svg" width="28" /> |
-| **XForge SDK** | Developer APIs, scoped tokens & webhooks | <img src="assets/products/xforge-sdk.svg" width="28" /> |
-| **XForge ID** | Unified auth (Passkeys, 2FA, OAuth, sessions) | <img src="assets/products/xforge-id.svg" width="28" /> |
-| **XForge Labs** | Opt-in experimental research & beta flags | <img src="assets/products/xforge-labs.svg" width="28" /> |
-| **XForge Support** | Help center, tickets & publisher intake | <img src="assets/products/xforge-support.svg" width="28" /> |
-| **XForge Status** | Service availability & incident tracking | <img src="assets/products/xforge-status.svg" width="28" /> |
+| **XForge Basic** *(Free)* | Essential utilities, local diagnostics, and full XForge Hub community access | <img src="assets/products/xforge-basic.svg" width="28" /> |
+| **XForge Pro** *(Premium)* | Advanced customization, encrypted cloud sync, signed extensions, and priority releases | <img src="assets/products/xforge-pro.svg" width="28" /> |
+| **XForge Hub & Cloud** | Unified community forums, central dashboard, downloads, and legal trust center | <img src="assets/products/xforge-hub.svg" width="28" /> |
 
 ---
 

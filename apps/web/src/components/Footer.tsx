@@ -6,9 +6,8 @@ const FOOTER_GROUPS = [
     title: 'Ecosystem',
     links: [
       { href: '/products', label: 'All Products' },
-      { href: '/products/studio', label: 'XForge Studio' },
-      { href: '/products/ai', label: 'XForge AI' },
-      { href: '/products/cloud', label: 'XForge Cloud' },
+      { href: '/products/basic', label: 'XForge Basic' },
+      { href: '/products/pro', label: 'XForge Pro' },
       { href: '/cloud', label: 'Cloud Dashboard' },
       { href: '/admin', label: 'Admin Console' },
       { href: '/downloads', label: 'Downloads' },

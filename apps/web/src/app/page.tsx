@@ -76,15 +76,15 @@ export default function HomePage() {
             <div>
               <p className="text-xs font-medium uppercase tracking-widest text-[var(--fg-muted)]">Ecosystem</p>
               <h2 className="mt-2 text-3xl font-semibold tracking-tight text-[var(--fg-strong)]">
-                Twelve unified products. One identity.
+                Two focused tiers. One independent ecosystem.
               </h2>
             </div>
             <Link href="/products" className="text-sm font-medium text-[var(--fg-strong)] hover:underline">
-              View all products →
+              Compare Basic &amp; Pro →
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
             {PRODUCTS.map((product) => (
               <Link
                 key={product.slug}
