@@ -8,9 +8,7 @@ import { useTheme } from './ThemeProvider';
 const NAV_LINKS = [
   { href: '/products', label: 'Products' },
   { href: '/community', label: 'Community' },
-  { href: '/marketplace', label: 'Marketplace' },
   { href: '/developers', label: 'Developers' },
-  { href: '/docs', label: 'Resources' },
   { href: '/downloads', label: 'Downloads' },
   { href: '/pricing', label: 'Pricing' },
   { href: '/support', label: 'Support' }

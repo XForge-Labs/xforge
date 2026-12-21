@@ -7,7 +7,6 @@ const ADMIN_SECTIONS = [
   'User management',
   'Product management',
   'Community moderation',
-  'Marketplace moderation',
   'Creator management',
   'Release management',
   'Download management',

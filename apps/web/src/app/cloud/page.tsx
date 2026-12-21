@@ -12,7 +12,6 @@ const CLOUD_SECTIONS = [
   'Workflows',
   'AI Assistant',
   'Studio',
-  'Marketplace',
   'Community',
   'Downloads',
   'Devices',

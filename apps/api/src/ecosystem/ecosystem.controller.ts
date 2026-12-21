@@ -1,23 +1,8 @@
-import { Body, Controller, Get, Param, Patch, Post, Req, UseGuards } from '@nestjs/common';
+import { Body, Controller, Get, Post, UseGuards } from '@nestjs/common';
 import { IsString } from 'class-validator';
-import { Request } from 'express';
 import { AuthGuard } from '../common/guards/auth.guard';
 import { Roles } from '../common/guards/roles.guard';
 import { PrismaService } from '../prisma/prisma.service';
-
-class SubmitMarketplaceDto {
-  @IsString()
-  slug: string;
-
-  @IsString()
-  name: string;
-
-  @IsString()
-  itemType: string;
-
-  @IsString()
-  compatibility: string;
-}
 
 class CreateReleaseDto {
   @IsString()
@@ -56,10 +41,6 @@ class SubmitComplaintDto {
   details: string;
 }
 
-interface AuthedRequest extends Request {
-  user: { sub: string };
-}
-
 @Controller('ecosystem')
 export class EcosystemController {
   constructor(private readonly prisma: PrismaService) {}
@@ -75,32 +56,6 @@ export class EcosystemController {
   createRelease(@Body() dto: CreateReleaseDto) {
     return this.prisma.releaseArtifact.create({
       data: { ...dto, permissions: [], limitations: [] }
-    });
-  }
-
-  @Get('marketplace')
-  listMarketplace() {
-    return this.prisma.marketplaceItem.findMany({
-      where: { isDisabled: false, scanStatus: 'PASSED' },
-      orderBy: { createdAt: 'desc' }
-    });
-  }
-
-  @UseGuards(AuthGuard)
-  @Post('marketplace')
-  submitMarketplace(@Req() req: AuthedRequest, @Body() dto: SubmitMarketplaceDto) {
-    return this.prisma.marketplaceItem.create({
-      data: { ...dto, creatorId: req.user.sub, scanStatus: 'PENDING' }
-    });
-  }
-
-  @UseGuards(AuthGuard)
-  @Roles('ADMIN', 'MODERATOR', 'FOUNDER')
-  @Patch('marketplace/:id/disable')
-  disableMarketplaceItem(@Param('id') id: string) {
-    return this.prisma.marketplaceItem.update({
-      where: { id },
-      data: { isDisabled: true, scanStatus: 'DISABLED' }
     });
   }
 

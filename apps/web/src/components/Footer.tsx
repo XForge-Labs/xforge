@@ -15,10 +15,9 @@ const FOOTER_GROUPS = [
     ]
   },
   {
-    title: 'Community & Market',
+    title: 'Community',
     links: [
       { href: '/community', label: 'XForge Hub' },
-      { href: '/marketplace', label: 'Marketplace' },
       { href: '/blog', label: 'Blog' },
       { href: '/tutorials', label: 'Tutorials' },
       { href: '/roadmap', label: 'Roadmap' }
